@@ -1,7 +1,14 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>netcoreapp3.1;net461;netstandard2.0</TargetFrameworks>
-    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>    
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>StrongKey.snk</AssemblyOriginatorKeyFile>
+    <PackageId>$(AssemblyName).Signed</PackageId>
+    <Version>2022.3.1</Version>
+    <Description>A .NET Library to talk to JetBrains YouTrack (signed version).</Description>
+    <PackageProjectUrl>https://github.com/dimasrespect/YouTrackSharp/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/dimasrespect/YouTrackSharp.git</RepositoryUrl>    
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
